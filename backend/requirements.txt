@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+google-auth
+google-auth-oauthlib
+google-api-python-client
+sqlalchemy
+alembic
+psycopg2-binary
+databases
+pydantic
+python-multipart
+boto3
+redis
+rq
+cryptography
+jinja2
