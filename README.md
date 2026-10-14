@@ -1,6 +1,6 @@
-# yt-manager (scaffold)
+# YT-Manager
 
-This repository is a scaffold for a YouTube video management tool:
+This repository is for a YouTube video management tool:
 - Backend: FastAPI (Python)
 - Frontend: React (Vite)
 - Database: PostgreSQL (SQLAlchemy + Alembic)
@@ -10,7 +10,7 @@ This repository is a scaffold for a YouTube video management tool:
 
 This scaffold includes example endpoints for OAuth, video list, video metadata CRUD, upload placeholders, scheduling job skeleton, and deployment infra (docker-compose).
 
-**What I generated:** basic files to get started. You'll need to fill in credentials, implement production error handling, and extend features as required.
+**What is this:** basic files to get started. You'll need to fill in credentials, implement production error handling, and extend features as required.
 
 ## Quick dev notes (local)
 1. Copy `.env.example` to `.env` and set values.
